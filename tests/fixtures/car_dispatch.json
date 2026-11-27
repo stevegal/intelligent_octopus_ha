@@ -1,0 +1,48 @@
+{
+  "planned_dispatches": [
+    {
+      "start": "2026-11-27T03:30:00+00:00",
+      "end": "2026-11-27T05:30:00+00:00",
+      "charge_in_kwh": -18.784,
+      "source": "SMART"
+    },
+    {
+      "start": "2026-11-27T07:30:00+00:00",
+      "end": "2026-11-27T08:00:00+00:00",
+      "charge_in_kwh": -1.216,
+      "source": "SMART"
+    }
+  ],
+  "completed_dispatches": [
+    {
+      "start": "2026-11-25T20:00:00+00:00",
+      "end": "2026-11-25T20:30:00+00:00",
+      "charge_in_kwh": -0.02,
+      "source": "unknown",
+      "location": "AT_HOME"
+    }
+  ],
+  "started_dispatches": [
+    {
+      "start": "2026-11-25T07:30:00+00:00",
+      "end": "2026-11-25T08:00:00+00:00"
+    }
+  ],
+  "started_actual_dispatches": [
+    {
+      "start": "2026-11-25T07:30:00+00:00",
+      "end": "2026-11-25T08:00:00+00:00"
+    }
+  ],
+  "provider": "JEDLIX_V2",
+  "vehicle_battery_size_in_kwh": null,
+  "charge_point_power_in_kw": null,
+  "current_start": null,
+  "current_end": null,
+  "next_start": "2026-11-27T03:30:00+00:00",
+  "next_end": "2026-11-27T05:30:00+00:00",
+  "manually_refresh_dispatches": false,
+  "minimum_dispatch_duration_in_minutes": 0,
+  "icon": "mdi:power-plug-battery",
+  "friendly_name": "My Car"
+}
