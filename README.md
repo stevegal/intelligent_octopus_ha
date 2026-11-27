@@ -13,3 +13,9 @@ I've included the .vscode settings to get you going quickly and some tests to he
 use a virual environment!
 
 use the toml for dependencies!
+
+The python for pyscript is in the `pyscript` folder. Copy *just* the `octopus_to_solis.py` to your Home Assistant pyscript folder.
+
+Simply call with `pyscript.octopus_to_solis` - no extra arguments needed.
+
+You can control which intelligent dispatch sensors to use if you don't want to auto discover.
